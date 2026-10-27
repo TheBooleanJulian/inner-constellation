@@ -1,8 +1,8 @@
 <div align="center">
 
-# Second Brain
+# Inner Constellation
 
-**A private, multi-user interview app that builds a personal "second brain" document across ten life domains.**
+**A private, multi-user interview app that builds a personal "inner constellation" document across ten life domains.**
 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white)
@@ -15,13 +15,13 @@
 
 ## What it does
 
-Second Brain is a private, multi-user interview app: it asks you structured questions across ten life domains and builds up a personal document, visualized as a constellation. Each user's document is private to their account — it lives in Postgres, not on disk, and is only ever served to a logged-in session. An Anthropic-powered proxy drives the interview engine server-side, so the API key never reaches the client.
+Inner Constellation is a private, multi-user interview app: it asks you structured questions across ten life domains and builds up a personal document, visualized as a constellation. Each user's document is private to their account — it lives in Postgres, not on disk, and is only ever served to a logged-in session. An Anthropic-powered proxy drives the interview engine server-side, so the API key never reaches the client.
 
 ## Features
 
 - Email + password signup/login/logout with JWT cookie sessions
 - Per-user document state stored as JSONB in Postgres, isolated per account
-- Constellation-style visualization of the second-brain document across ten life domains
+- Constellation-style visualization of the inner-constellation document across ten life domains
 - Server-side Anthropic proxy for the interview engine — API key never exposed to the client
 - Database schema (`users`, `profiles`) applied automatically on boot
 
@@ -33,7 +33,7 @@ Second Brain is a private, multi-user interview app: it asks you structured ques
 | Auth | bcrypt + JWT (cookie session) |
 | Database | PostgreSQL (JSONB per-user document state) |
 | AI | Claude API (Anthropic), server-side proxy |
-| Frontend | Single-file HTML (`public/second-brain.html`) |
+| Frontend | Single-file HTML (`public/inner-constellation.html`) |
 
 ## Screenshots
 
@@ -42,8 +42,8 @@ _Screenshots coming soon._
 ## Quick Start
 
 ```bash
-git clone https://github.com/TheBooleanJulian/second-brain
-cd second-brain
+git clone https://github.com/TheBooleanJulian/inner-constellation
+cd inner-constellation
 npm install
 cp .env.example .env   # fill in DATABASE_URL, JWT_SECRET, ANTHROPIC_API_KEY
 npm start
@@ -62,10 +62,10 @@ Requires a Postgres database reachable at `DATABASE_URL`.
 ## Project Structure
 
 ```
-second-brain/
+inner-constellation/
 |-- server.js               # Express app: auth, per-user state API, Anthropic proxy
 |-- db/init.sql              # users + profiles (per-user JSONB) tables, applied on boot
-|-- public/second-brain.html # frontend: login/signup + the constellation app
+|-- public/inner-constellation.html # frontend: login/signup + the constellation app
 |-- package.json
 `-- .env.example
 ```
@@ -89,8 +89,9 @@ No static hosting / GitHub Pages — this needs a real backend process to keep d
 
 ## Changelog
 
+- **2026-10-27** — Renamed from Second Brain to Inner Constellation (repo, package, page and prompt wording).
 - **2026-07-04** — Converted to a multi-user app with private, per-account storage
-- **2026-07-04** — Initial release: second-brain constellation app
+- **2026-07-04** — Initial release: inner-constellation constellation app
 
 ## License
 

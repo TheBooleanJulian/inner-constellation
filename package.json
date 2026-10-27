@@ -1,8 +1,8 @@
 {
-  "name": "second-brain",
+  "name": "inner-constellation",
   "version": "1.0.0",
   "private": true,
-  "description": "Private, multi-user second-brain interview app",
+  "description": "Private, multi-user inner-constellation interview app",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

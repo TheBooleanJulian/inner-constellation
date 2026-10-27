@@ -146,7 +146,7 @@ app.post('/api/interview', requireAuth, async (req, res) => {
   if (!domain || !Array.isArray(messages)) return res.status(400).json({ error: 'Invalid request' });
   if (!ANTHROPIC_API_KEY) return res.status(500).json({ error: 'Interview engine is not configured' });
 
-  const systemPrompt = `You are conducting a warm, perceptive interview about the user's "${domain.name}" (${domain.desc}) as part of building their personal second-brain document. This is one of ten life domains being explored.
+  const systemPrompt = `You are conducting a warm, perceptive interview about the user's "${domain.name}" (${domain.desc}) as part of building their personal inner-constellation document. This is one of ten life domains being explored.
 
 Given the conversation so far, respond with ONLY a raw JSON object, no markdown fences, no preamble, matching exactly this shape:
 {"distilled": ["concise third-person statement of new, concrete information or insight from the user's last answer", "..."], "reply": "one brief warm acknowledgment (max 1 sentence) plus exactly one thoughtful follow-up question that goes deeper into this domain or opens a new facet of it", "depth_increment": <integer 1-3, how substantive the new information was>, "domain_saturated": <boolean, true only if this domain has been thoroughly explored across many exchanges>}
@@ -185,12 +185,12 @@ Rules for "distilled": only include genuinely new facts, values, patterns, or se
 });
 
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'second-brain.html'));
+  res.sendFile(path.join(__dirname, 'public', 'inner-constellation.html'));
 });
 
 initDb()
   .then(() => {
-    app.listen(PORT, () => console.log(`Second Brain listening on :${PORT}`));
+    app.listen(PORT, () => console.log(`Inner Constellation listening on :${PORT}`));
   })
   .catch(e => {
     console.error('Failed to initialize database', e);
