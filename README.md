@@ -91,7 +91,7 @@ No static hosting / GitHub Pages — this needs a real backend process to keep d
 
 - **2026-10-27** — Renamed from Second Brain to Inner Constellation (repo, package, page and prompt wording).
 - **2026-07-04** — Converted to a multi-user app with private, per-account storage
-- **2026-07-04** — Initial release: inner-constellation constellation app
+- **2026-07-04** — Initial release: second-brain constellation app
 
 ## License
 
