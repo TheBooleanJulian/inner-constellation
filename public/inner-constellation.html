@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Second Brain — Constellation</title>
+<title>Inner Constellation — Constellation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -271,7 +271,7 @@
 
 <div id="authScreen">
   <div class="auth-card">
-    <span class="eyebrow">Second Brain</span>
+    <span class="eyebrow">Inner Constellation</span>
     <h1 id="authTitle">Sign in</h1>
     <p class="sub" id="authSub">Your document is private to your account.</p>
     <div class="auth-error" id="authError"></div>
@@ -295,7 +295,7 @@
 <div id="app" style="display:none;">
   <header>
     <div class="brand">
-      <span class="eyebrow">Second Brain</span>
+      <span class="eyebrow">Inner Constellation</span>
       <h1>Your Constellation</h1>
     </div>
     <div class="welcome" id="welcome"></div>
@@ -684,7 +684,7 @@
   // ---------- Document compilation ----------
   function compileMarkdown(){
     const now = new Date().toISOString().split('T')[0];
-    let md = `# Second Brain\n\n_Last updated: ${now}_\n\n> Compiled through guided interviews across ten domains of self.\n\n---\n\n`;
+    let md = `# Inner Constellation\n\n_Last updated: ${now}_\n\n> Compiled through guided interviews across ten domains of self.\n\n---\n\n`;
     let any = false;
     DOMAINS.forEach(d => {
       const pts = state.domains[d.id].distilled;
@@ -722,7 +722,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'second-brain.md';
+    a.download = 'inner-constellation.md';
     document.body.appendChild(a);
     a.click();
     a.remove();

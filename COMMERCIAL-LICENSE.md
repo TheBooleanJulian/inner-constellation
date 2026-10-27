@@ -1,6 +1,6 @@
 # Commercial Licensing
 
-Second Brain is dual licensed. The code in this repository is available under the [GNU Affero General Public License v3 (AGPLv3)](LICENSE), free of charge, for anyone willing to comply with its terms.
+Inner Constellation is dual licensed. The code in this repository is available under the [GNU Affero General Public License v3 (AGPLv3)](LICENSE), free of charge, for anyone willing to comply with its terms.
 
 If your organization wants to:
 
@@ -13,7 +13,7 @@ a separate commercial license is available. Because the copyright holder (TheBoo
 
 ## How it works
 
-1. Open an issue on [github.com/TheBooleanJulian/second-brain](https://github.com/TheBooleanJulian/second-brain/issues) describing your intended use, or reach out via [github.com/TheBooleanJulian](https://github.com/TheBooleanJulian).
+1. Open an issue on [github.com/TheBooleanJulian/inner-constellation](https://github.com/TheBooleanJulian/inner-constellation/issues) describing your intended use, or reach out via [github.com/TheBooleanJulian](https://github.com/TheBooleanJulian).
 2. Terms and fees are negotiated per organization — there's no fixed price list yet, since usage can range from "embed a small feature" to "resell as part of a product."
 3. Once agreed, you'll receive a signed agreement covering your specific rights.
 
