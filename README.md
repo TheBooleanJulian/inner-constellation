@@ -39,7 +39,11 @@ Inner Constellation is a private, multi-user interview app: it asks you structur
 
 ## Screenshots
 
-_Screenshots coming soon._
+Shown with a demo profile.
+
+![Ten life domains arranged around the centre, brighter where more has been recorded](docs/screenshots/constellation.png)
+
+![The compiled document open beside the constellation](docs/screenshots/document.png)
 
 ## Quick Start
 
